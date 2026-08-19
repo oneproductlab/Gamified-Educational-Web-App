@@ -1,0 +1,18 @@
+{
+  "name": "MathStars — Year 1 Addition",
+  "short_name": "MathStars",
+  "description": "Gamified maths learning for UK KS1 children (ages 5–7).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#6a4dff",
+  "theme_color": "#6a4dff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
